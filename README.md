@@ -47,5 +47,5 @@ java TemperatureConverter
 ---
 
 ## 📝 Author
-*Kaustav Bhardwaj*  
+*Kunal Sharma*  
 Software Development Intern | SkillCraft Technology
